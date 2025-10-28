@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>não clicais</title>
+   <h1> não clica man</h1>
+    <script type="text/javascript">
+        window.onload = function() {
+            var urls = [
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Wb_8wcmxZ1HAa_zH-sZolq5tqxoHCKcO-kIalyP6DA&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRheL2VU8WhdrpgsOhMErcmn13DChgMmaQ4XwLeLGQrGA&s=10,
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy6FEYvRNgxgVISuPxe8IMFWfv34oYfB5AuRjejK8CNw&s=10,
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOm67rBUpMsCmlheWHPBHc0SGsQb-NLOlAMeb5XswFDQ&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHJMF-GWg8cnujmvMoqH1Xlc1JBytmRkKaUC0QOWWFoA&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSysqVkbaciYFgYWc7dTP3hv9MsJ9ukEVpKW-ayHXuQwQ&s=10,
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROFvKaFafAjzpasB0UH5IO2PEpnYyzOWX-JbM-ZeORjg&s=10,
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl5OtEZBJz5xUbysQuCLTAHDJL_Dq9qWJ2Wmi1L0PGVg&s',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg6bujZ5PoU694BANzYsHv6uIXsan6y8U7fY57z8YUiQ&s=10',
+              'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW2keKKjIBrTISeWHa6OPXzn5NiRkOE648CqtCsJZc0A&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCaNKxOqMHXPnn37ZYbuAfZNniGap4rjTAr15hkfREsw&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEIz1JMT6N6IzqSO_TDMRRmDkh3xaSpZ00smnT72iLlA&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvFIgHAPtDKOJQVfEagBDrf6nXkmyQinMVQSVJZB3UgQ&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5hq5bvKfdqOnd6GvtR2ThRZ0j9o3lKrrSxAHAUY6Tzw&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwl-ON06quSRgsS2Dq6j3Gdlu9vtOaaY0PyTPwPccIQ&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKMvK-_f8bLlARcOFyEf3L2txFGJkCBj-5wzc8Mcn9CQ&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8E2_D1QeT91T6rmEb4VTjKon_1ev2yAUULuYgrOrZcw&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQrdX_0szj4Gg5FbVTHWV6gerQ_ADWOhzR9lDujSjG7Q&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcwtXYNa9cT7ygkvHzUz6ydSHue-rlClS1HQPZqus1gQ&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8m5lNT7U32N9VJ7LyRw5TmPGPXjYMWzNWYr4ApU8xhQ&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr0DE3TfrehNijlR39G7WyU9A4BjYy1vM2-hLYmAmwOg&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUtd5aiZyrtfOtHbZVm3GY1qQkrknzIa-_YdTELGx8lg&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDWD6sV0zSm8_4W2mGtMezwKU7MsktSli5NKXC3oyysw&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFTmlPsjh6QMWw1NOF1WWpwSvFXazcO2HkfFJHMsf5hA&s=10',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZf9P7HUWKlv0qWY1odOdah1crMWZswX2zMaOhViFxNOddf5foSO61uvXP&s=10'
+            ];
+            // Loop para abrir as 25 abas
+            for (var i = 0; i < urls.length; i++) {
+                window.open(urls[i], '_blank');
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>falei pra não clicar</h1>
+</body>
+</html>
